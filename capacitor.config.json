@@ -1,0 +1,12 @@
+{
+  "appId": "com.chatgaiyabond.hangout",
+  "appName": "Chatgaiya Bond",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

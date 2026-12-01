@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Chatgaiya Bond</string>
+    <string name="title_activity_main">Chatgaiya Bond</string>
+    <string name="package_name">com.chatgaiyabond.hangout</string>
+    <string name="custom_url_scheme">com.chatgaiyabond.hangout</string>
+</resources>

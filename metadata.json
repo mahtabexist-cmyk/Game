@@ -1,0 +1,6 @@
+{
+  "name": "Chatgaiya Bond: Bangladeshi Street Hangout",
+  "description": "An atmospheric 3D multiplayer social hangout in Chatgaiya streets with roadside tea stalls, proximity voice chat, continuous cigarette smoke vibes, and mini-games.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
